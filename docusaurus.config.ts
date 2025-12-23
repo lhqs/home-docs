@@ -40,10 +40,11 @@ const config: Config = {
     contact: 'lhqs1314@gmail.com',
   },
 
-  scripts: [
+  headTags: [
     {
-      type: 'application/ld+json',
-      content: JSON.stringify({
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
         name: '家居收纳完全指南',
