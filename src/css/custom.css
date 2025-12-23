@@ -1,0 +1,98 @@
+:root {
+  --ifm-color-primary: #3d6b5a;
+  --ifm-color-primary-dark: #355e4f;
+  --ifm-color-primary-darker: #32584a;
+  --ifm-color-primary-darkest: #29483d;
+  --ifm-color-primary-light: #457967;
+  --ifm-color-primary-lighter: #4a806d;
+  --ifm-color-primary-lightest: #5a9480;
+
+  --ifm-font-family-base: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC',
+    'Helvetica Neue', Arial, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-code-font-size: 92%;
+  --ifm-leading: 1.75;
+
+  --ifm-background-color: #fbfaf7;
+  --ifm-background-surface-color: #ffffff;
+
+  --site-surface: #ffffff;
+  --site-surface-2: #f6f4ef;
+  --site-border: rgba(29, 35, 32, 0.12);
+  --site-shadow-sm: 0 1px 1px rgba(16, 24, 20, 0.04), 0 4px 16px rgba(16, 24, 20, 0.06);
+  --site-shadow-lg: 0 10px 30px rgba(16, 24, 20, 0.10), 0 2px 10px rgba(16, 24, 20, 0.06);
+
+  --site-badge-bg: rgba(61, 107, 90, 0.10);
+  --site-badge-fg: rgba(41, 72, 61, 0.92);
+
+  --docusaurus-highlighted-code-line-bg: rgba(61, 107, 90, 0.08);
+
+  --site-page-bg: radial-gradient(1100px 600px at 0% 0%, rgba(61, 107, 90, 0.09), transparent 55%),
+    radial-gradient(900px 520px at 100% 0%, rgba(176, 130, 91, 0.08), transparent 55%),
+    radial-gradient(900px 520px at 60% 120%, rgba(86, 109, 173, 0.06), transparent 55%),
+    var(--ifm-background-color);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #77b69d;
+  --ifm-color-primary-dark: #69ad91;
+  --ifm-color-primary-darker: #63a98d;
+  --ifm-color-primary-darkest: #528b74;
+  --ifm-color-primary-light: #85bfa8;
+  --ifm-color-primary-lighter: #8bc3ac;
+  --ifm-color-primary-lightest: #9fd0bc;
+
+  --ifm-background-color: #0d1210;
+  --ifm-background-surface-color: #121916;
+
+  --site-surface: #121916;
+  --site-surface-2: #0f1512;
+  --site-border: rgba(229, 233, 230, 0.12);
+  --site-shadow-sm: 0 1px 1px rgba(0, 0, 0, 0.25), 0 10px 30px rgba(0, 0, 0, 0.25);
+  --site-shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.35), 0 6px 18px rgba(0, 0, 0, 0.25);
+
+  --site-badge-bg: rgba(119, 182, 157, 0.12);
+  --site-badge-fg: rgba(220, 240, 231, 0.92);
+
+  --docusaurus-highlighted-code-line-bg: rgba(119, 182, 157, 0.14);
+  --site-page-bg: radial-gradient(1100px 600px at 0% 0%, rgba(119, 182, 157, 0.12), transparent 55%),
+    radial-gradient(900px 520px at 100% 0%, rgba(176, 130, 91, 0.12), transparent 55%),
+    radial-gradient(900px 520px at 60% 120%, rgba(86, 109, 173, 0.10), transparent 55%),
+    var(--ifm-background-color);
+}
+
+html,
+body,
+#__docusaurus {
+  background: var(--site-page-bg);
+}
+
+.navbar {
+  background: rgba(251, 250, 247, 0.72);
+  backdrop-filter: saturate(1.2) blur(10px);
+  border-bottom: 1px solid var(--site-border);
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(13, 18, 16, 0.72);
+}
+
+.main-wrapper {
+  background: transparent;
+}
+
+.footer {
+  border-top: 1px solid var(--site-border);
+}
+
+.theme-doc-markdown h1,
+.theme-doc-markdown h2,
+.theme-doc-markdown h3 {
+  letter-spacing: -0.01em;
+}
+
+.theme-doc-markdown a {
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.15em;
+}

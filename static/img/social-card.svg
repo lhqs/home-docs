@@ -1,0 +1,49 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFAF7" />
+      <stop offset="0.55" stop-color="#F6F4EF" />
+      <stop offset="1" stop-color="#FBFAF7" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 150) rotate(35) scale(520 320)">
+      <stop stop-color="#3D6B5A" stop-opacity="0.20" />
+      <stop offset="1" stop-color="#3D6B5A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 110) rotate(140) scale(560 340)">
+      <stop stop-color="#B0825B" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#B0825B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 540) rotate(210) scale(640 380)">
+      <stop stop-color="#566DAD" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#566DAD" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow1)" />
+  <rect width="1200" height="630" fill="url(#glow2)" />
+  <rect width="1200" height="630" fill="url(#glow3)" />
+
+  <g transform="translate(86 86)">
+    <rect x="0" y="0" width="172" height="172" rx="40" fill="#0D1210" />
+    <g transform="translate(20 20)" stroke="#DCEFE7" stroke-width="10" fill="none">
+      <rect x="12" y="12" width="108" height="108" rx="24" />
+      <path d="M28 64H104" stroke-linecap="round" />
+      <rect x="28" y="28" width="34" height="30" rx="10" fill="#77B69D" fill-opacity="0.22" />
+      <rect x="28" y="78" width="76" height="32" rx="12" fill="#B0825B" fill-opacity="0.18" />
+    </g>
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#0D1210">
+    <text x="310" y="212" font-size="62" font-weight="700" letter-spacing="-0.5">家居收纳完全指南</text>
+    <text x="310" y="268" font-size="30" fill="#3E4B45">把空间变成系统，把生活变得轻盈</text>
+    <text x="310" y="338" font-size="26" fill="#4C5B55">方法论 · 空间规划 · 技巧实战 · 工具清单 · 内容变现</text>
+  </g>
+
+  <g fill="#0D1210" fill-opacity="0.12">
+    <rect x="310" y="392" width="820" height="2" rx="1" />
+  </g>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#3E4B45">
+    <text x="310" y="450" font-size="22">从「目录导航」开始：把整理变成可复用的流程</text>
+  </g>
+</svg>

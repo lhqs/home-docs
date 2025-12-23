@@ -1,0 +1,29 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M30 30C30 24.4772 34.4772 20 40 20H88C93.5228 20 98 24.4772 98 30V98C98 103.523 93.5228 108 88 108H40C34.4772 108 30 103.523 30 98V30Z"
+    stroke="currentColor"
+    stroke-width="8"
+  />
+  <path d="M42 62H86" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+  <path
+    d="M44 40C44 37.7909 45.7909 36 48 36H56C58.2091 36 60 37.7909 60 40V50C60 52.2091 58.2091 54 56 54H48C45.7909 54 44 52.2091 44 50V40Z"
+    fill="currentColor"
+    fill-opacity="0.14"
+    stroke="currentColor"
+    stroke-width="6"
+  />
+  <path
+    d="M68 40C68 37.7909 69.7909 36 72 36H80C82.2091 36 84 37.7909 84 40V50C84 52.2091 82.2091 54 80 54H72C69.7909 54 68 52.2091 68 50V40Z"
+    fill="currentColor"
+    fill-opacity="0.08"
+    stroke="currentColor"
+    stroke-width="6"
+  />
+  <path
+    d="M44 74C44 71.7909 45.7909 70 48 70H80C82.2091 70 84 71.7909 84 74V86C84 88.2091 82.2091 90 80 90H48C45.7909 90 44 88.2091 44 86V74Z"
+    fill="currentColor"
+    fill-opacity="0.10"
+    stroke="currentColor"
+    stroke-width="6"
+  />
+</svg>
